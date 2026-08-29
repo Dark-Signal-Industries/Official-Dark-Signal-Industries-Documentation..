@@ -1,5 +1,5 @@
-# .github
-The official organizational hub of Dark Signal Industries.
+# The official organizational hub of Dark Signal Industries.
+
 # DARK SIGNAL INDUSTRIES
 
 > **Engineering intelligent systems beyond the boundaries of conventional computing.**
